@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <title>Barbería El Corte Fino | Cortes de Precisión en Tu Barrio</title>
+    <meta name="description" content="Barbería tradicional en tu barrio. Cortes de precisión, perfilado de barba y trato personal sin esperas. Precios claros desde $150 MXN." />
+
+    <link rel="icon" type="image/png" href="/logo.png" />
+    
+    <meta property="og:title" content="Barbería El Corte Fino" />
+    <meta property="og:description" content="Oficio artesanal y corte de precisión. Reserva tu cita vía WhatsApp." />
+    <meta property="og:image" content="/logo.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,600;0,800;1,400&display=swap" rel="stylesheet">
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'azul-marino': '#1B2A41',
+              'azul-oscuro': '#111B2B',
+              'dorado-bronce': '#C9A227',
+              'gris-pizarra': '#4A5568',
+              'gris-claro': '#F8FAFC',
+            },
+            fontFamily: {
+              serif: ['Playfair Display', 'serif'],
+              sans: ['Inter', 'sans-serif'],
+            }
+          }
+        }
+      }
+    </script>
+  </head>
+  <body class="bg-gris-claro text-gris-pizarra font-sans antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
